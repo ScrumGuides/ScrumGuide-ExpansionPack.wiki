@@ -1,7 +1,7 @@
 
 Help us make the Scrum Guide Expansion Pack accessible to everyone worldwide by -Contributing-to-the-Scrum-Guide-Expansion-Pack Translation-Guide!
 
-Please read the [Code of Conduct for Translation Contributors](Code-of-Conduct-for-Scrum-Guide-Expansion-Pack-Translators) before starting.
+Please read the [Code of Conduct for Translation Contributors](Code-of-Conduct-for-Scrum-Guide-Expansion-Pack-Translation-Guide-) before starting.
 
 ## 🎯 Quick Start - Choose Your Path
 
@@ -12,11 +12,11 @@ Please read the [Code of Conduct for Translation Contributors](Code-of-Conduct-f
 **Process:**
 
 1. Fork the repository
-2. Create translation files with our [Automated Setup](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#option-a-automated-setup-powershell---recommended)
+2. Create translation files with our [Automated Setup](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#option-a-automated-setup-powershell---recommended)
 3. Collaborate with other translators
 4. Submit Pull Request for review
 
-[📖 Skip to GitHub Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#github-workflow) →
+[📖 Skip to GitHub Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#github-workflow) →
 
 ### Option 2: Manual Submission (for contributors who don't understand GitHub)
 
@@ -29,7 +29,7 @@ Please read the [Code of Conduct for Translation Contributors](Code-of-Conduct-f
 3. Submit completed Translation-Guide via GitHub Issues
 4. We'll create the Pull Request for community review
 
-[📖 Skip to Manual Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#manual-workflow) →
+[📖 Skip to Manual Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#manual-workflow) →
 
 ---
 
@@ -148,7 +148,7 @@ description: "Your translated description"
 ```
 
 3. Translate the entire content while preserving:
-   - Markdown formatting (`##`, `**bold**`, `[links](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/url)`)
+   - Markdown formatting (`##`, `**bold**`, `[links](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/url)`)
    - Hugo shortcodes
    - Reference numbers (40), (58), etc.
    - HTML comments and IDs
@@ -227,7 +227,7 @@ git push origin translation/add-{LANG}-language
 
 ## 📝 Manual Workflow
 
-> 💡 **Tip:** Even if you're using the manual workflow, you can still use our [PowerShell automation script](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#option-a-automated-setup-powershell---recommended) to generate the template files - just fork the repo temporarily, run the script, then download the generated files to work with locally.
+> 💡 **Tip:** Even if you're using the manual workflow, you can still use our [PowerShell automation script](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#option-a-automated-setup-powershell---recommended) to generate the template files - just fork the repo temporarily, run the script, then download the generated files to work with locally.
 
 ### Step 1: Get Translation Templates
 

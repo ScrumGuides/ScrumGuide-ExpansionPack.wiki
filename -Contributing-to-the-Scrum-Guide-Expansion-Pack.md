@@ -8,15 +8,15 @@ We welcome and appreciate contributions from the community! This guide outlines 
 
 ## Table of Contents
 
-- [Ways to Contribute](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#ways-to-contribute)
-- [Getting Started](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#-Getting-Started)
-- [Contribution Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#contribution-workflow)
-- [Content Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#content-contributions)
-- [Translation Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#translation-contributions)
-- [Code Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#code-contributions)
-- [Style Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#style-guidelines)
-- [Review Process](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#review-process)
-- [Community Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#community-guidelines)
+- [Ways to Contribute](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#ways-to-contribute)
+- [Getting Started](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#-Getting-Started)
+- [Contribution Workflow](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#contribution-workflow)
+- [Content Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#content-contributions)
+- [Translation Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#translation-contributions)
+- [Code Contributions](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#code-contributions)
+- [Style Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#style-guidelines)
+- [Review Process](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#review-process)
+- [Community Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#community-guidelines)
 
 ## Ways to Contribute
 
@@ -64,7 +64,7 @@ We welcome and appreciate contributions from the community! This guide outlines 
 Before -Contributing-to-the-Scrum-Guide-Expansion-Pack, please read:
 
 - [Code of Conduct](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/CODE_OF_CONDUCT.md)
-- [License Information](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/LICENSE)
+- [License Information](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/LICENSE)
 - This -Contributing-to-the-Scrum-Guide-Expansion-Pack guide
 
 ### 2. Set Up Your Environment
@@ -110,7 +110,7 @@ git checkout -b feature/your-feature-name
 
 ### 3. Make Your Changes
 
-- Follow the [Style Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#style-guidelines)
+- Follow the [Style Guidelines](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#style-guidelines)
 - Test your changes locally
 - Ensure all tests pass
 - Update documentation if needed
@@ -182,7 +182,7 @@ _Italic text_ for subtle emphasis
 
 1. Numbered lists for sequences
 
-[Link text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/URL) for external links
+[Link text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/URL) for external links
 ```
 
 ### Adding References

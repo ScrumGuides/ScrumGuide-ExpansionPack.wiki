@@ -78,7 +78,7 @@ The references section should not be translated
 | :------------------- | :-- | :------------------------------------------------- | :-- | :--------------------------------- |
 | Scrum                |     | Scrum Guide Expansion Pack                         |     | Cynefin                            |
 | Scrum Values         |     | Leader                                             |     | strategy                           |
-| Three Pillars        |     | Stakeholder                                        |     | Strategy -Deployment-Guide                |
+| Three Pillars        |     | Stakeholder                                        |     | Strategy --Deployment-Guide-Guide                |
 | Sprint Planning      |     | Supporter                                          |     | descaling                          |
 | Daily Scrum          |     | Acceptance Criteria                                |     | Product Operating Model            |
 | Sprint Review        |     | Outcome Criteria                                   |     | goal-oriented                      |

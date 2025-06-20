@@ -148,7 +148,7 @@ pandoc index.tlh.md -o scrum-guide-expansion-pack.tlh.pdf --include-before-body=
 
 ## Using the PowerShell Script
 
-> **📋 Prerequisites**: Ensure [PowerShell 7+](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#prerequisites) is installed before running the script.
+> **📋 Prerequisites**: Ensure [PowerShell 7+](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#prerequisites) is installed before running the script.
 
 The `Create-GuidePDFs.ps1` script automates the process:
 

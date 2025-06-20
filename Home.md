@@ -124,7 +124,7 @@ We welcome contributions from the community! Please see our [-Contributing-to-th
 
 ## License
 
-This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. See the [LICENSE](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/LICENSE) file for details.
+This project is licensed under the Creative Commons Attribution-ShareAlike 4.0 International (CC BY-SA 4.0) license. See the [LICENSE](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/LICENSE) file for details.
 
 ## Authors and Attribution
 

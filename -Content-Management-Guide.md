@@ -105,7 +105,7 @@ type: "download"
 # Available Downloads
 
 ## PDF Versions
-- **English**: [Download PDF](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/pdf/scrum-guide-expansion-pack-en.pdf)
+- **English**: [Download PDF](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/pdf/scrum-guide-expansion-pack-en.pdf)
 ```
 
 ## Multilingual Content Management

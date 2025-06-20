@@ -13,13 +13,13 @@ This guide is for project maintainers who have administrative access to the Scru
 
 ## Table of Contents
 
-- [Repository Protection Rules](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#repository-protection-rules)
-- [Version Numbering System](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#version-numbering-system)
-- [Release Management](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#release-management)
-- [Reverting Releases](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#reverting-releases)
-- [Author Attribution](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#author-attribution)
-- [Emergency Procedures](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#emergency-procedures)
-- [Maintainer Responsibilities](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#maintainer-responsibilities)
+- [Repository Protection Rules](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#repository-protection-rules)
+- [Version Numbering System](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#version-numbering-system)
+- [Release Management](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#release-management)
+- [Reverting Releases](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#reverting-releases)
+- [Author Attribution](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#author-attribution)
+- [Emergency Procedures](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#emergency-procedures)
+- [Maintainer Responsibilities](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#maintainer-responsibilities)
 
 ## Repository Protection Rules
 
@@ -262,7 +262,7 @@ The project uses GitVersion with these settings:
 A: The number after "preview" is the build count. It helps track how many changes have been made.
 
 **Q: What if I create the wrong version tag?**
-A: Follow the [advanced tag management process](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/#advanced-local-tag-management) to recreate the tag with the correct version.
+A: Follow the [advanced tag management process](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/#advanced-local-tag-management) to recreate the tag with the correct version.
 
 **Q: Should documentation follow the same rules as software?**
 A: Yes, but interpret "breaking changes" as content that would confuse existing users or require them to relearn concepts.

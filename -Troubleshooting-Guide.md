@@ -226,8 +226,8 @@ markup:
 2. **Verify image path in markdown**:
 
    ```markdown
-   ![Alt text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs//images/your-image.jpg) # ✅ Correct
-   ![Alt text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/docs/images/your-image.jpg) # ❌ Wrong
+   ![Alt text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs//images/your-image.jpg) # ✅ Correct
+   ![Alt text](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/docs/images/your-image.jpg) # ❌ Wrong
    ```
 
 3. **Check file permissions**:
@@ -582,4 +582,4 @@ Any other relevant information
 ---
 
 🔙 **Back to**: [Documentation Home](.__README)  
-🏠 **Return to**: [Project Root](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/docs-to-wiki/README.md)
+🏠 **Return to**: [Project Root](https://github.com/ScrumGuides/ScrumGuide-ExpansionPack/blob/main/README.md)
