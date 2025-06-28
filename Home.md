@@ -9,18 +9,21 @@ Welcome to the documentation for the **Scrum Guide Expansion Pack** project. Thi
 
 ## Quick Navigation
 
-- [🚀 Getting Started](.__-Getting-Started)
-- [🤝 -Contributing-to-the-Scrum-Guide-Expansion-Pack Guidelines](.__-Contributing-to-the-Scrum-Guide-Expansion-Pack)
-- [📝 Content Management](.__-Content-Management-Guide)
+- [Getting Started](.__-Getting-Started)
+- [-Contributing-to-the-Scrum-Guide-Expansion-Pack Guidelines](.__-Contributing-to-the-Scrum-Guide-Expansion-Pack)
+- [Content Management](.__-Content-Management-Guide)
 
 ### Technical Documentation
 
-- [🏗️ -Architecture-Overview Overview](.__-Architecture-Overview)
-- [🛠️ -Development-Guide Guide](.__-Development-Guide)
-- [🌐 -Deployment-Guide Guide](.__-Deployment-Guide)
-- [🔧 -Configuration-Reference Reference](.__-Configuration-Reference)
-- [⚙️ Maintainer Guide](.__-Maintainer-Guide)
-- [❓ -Troubleshooting-Guide](.__-Troubleshooting-Guide)
+- [-Architecture-Overview Overview](.__-Architecture-Overview)
+- [-Development-Guide Guide](.__-Development-Guide)
+- [-Deployment-Guide Guide](.__-Deployment-Guide)
+- [-Configuration-Reference Reference](.__-Configuration-Reference)
+- [Maintainer Guide](.__-Maintainer-Guide)
+- [Translation Guide](.__Translation-Guide)
+- [-Troubleshooting-Guide](.__-Troubleshooting-Guide)
+
+> **🚨 Important**: This project uses Hugo's new template system (v0.146.0+). See the [-Development-Guide Guide](.__-Development-Guide) for details about template structure and migration.
 
 ## Project Overview
 
