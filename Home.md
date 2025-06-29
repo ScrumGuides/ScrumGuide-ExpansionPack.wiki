@@ -9,9 +9,9 @@ Welcome to the documentation for the **Scrum Guide Expansion Pack** project. Thi
 
 ## Quick Navigation
 
-- [Getting Started](.__-Getting-Started)
-- [-Contributing-to-the-Scrum-Guide-Expansion-Pack Guidelines](.__-Contributing-to-the-Scrum-Guide-Expansion-Pack)
-- [Content Management](.__-Content-Management-Guide)
+- [Getting Started](Getting-Started)
+- [-Contributing-to-the-Scrum-Guide-Expansion-Pack Guidelines](Contributing-to-the-Scrum-Guide-Expansion-Pack)
+- [Content Management](Content-Management-Guide)
 
 ### Technical Documentation
 
